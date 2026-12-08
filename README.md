@@ -1,0 +1,2 @@
+# LogistiikanAT
+Sovellus näyttötutkintotilaisuuksien kirjaamiseen logistiikan alan ammattitutkinnoissa
